@@ -1,8 +1,7 @@
 <?php
 namespace App\Services;
-// use Image;
-// use Intervention\Image\Laravel\Facades\Image;
-use Intervention\Image\Laravel\Facades\Image;
+
+use Intervention\Image\Facades\Image;
 
 
 class FileService
