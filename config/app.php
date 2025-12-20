@@ -3,6 +3,7 @@
 use Illuminate\Support\Facades\Facade;
 use Illuminate\Support\ServiceProvider;
 
+
 return [
 
     /*
@@ -161,7 +162,7 @@ return [
         /*
          * Package Service Providers...
          */
-        // Intervention\Image\Drivers\Gd\Driver::class,
+        Intervention\Image\ImageServiceProvider::class,
 
         /*
          * Application Service Providers...

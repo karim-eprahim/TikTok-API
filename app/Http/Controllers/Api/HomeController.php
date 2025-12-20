@@ -4,7 +4,7 @@ namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
 use App\Http\Resources\AllPostsCollection;
-use app\Models\Post;
+use App\Models\Post;
 use Illuminate\Http\Request;
 
 class HomeController extends Controller
