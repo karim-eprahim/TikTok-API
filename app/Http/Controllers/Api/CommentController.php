@@ -21,7 +21,7 @@ class CommentController extends Controller
             $comment = new Comment;
             $comment -> post_id = $request->input('post_id');
             $comment -> user_id = auth()->user()->id;
-            $comment -> text = $request->input('post_id');
+            $comment -> text = $request->input('comment');
             $comment->save();
         }catch(\Exception $e){
             return response()->json(['error'=> $e->getMessage()],400);

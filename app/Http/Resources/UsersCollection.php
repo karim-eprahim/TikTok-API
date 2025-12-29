@@ -19,7 +19,7 @@ class UsersCollection extends ResourceCollection
                 'id' => $user->id,
                 'name' => $user->name,
                 'bio' => $user->bio,
-                'image' => asset($user->image),
+                'image' => asset($user->image ?? 'user-placeholder.png'),
                 'created_at' => $user->created_at,
                 'updated_at' => $user->updated_at,
             ];
